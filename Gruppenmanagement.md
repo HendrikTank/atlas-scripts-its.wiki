@@ -1,4 +1,4 @@
-Basiert auf dem Script [Aus Gruppe entfernen.action](atlas-scripts-its/blob/main/Aus%20Gruppe%20entfernen.action)
+Basiert auf dem Script [Aus Gruppe entfernen.action](https://github.com/HendrikTank/atlas-scripts-its/blob/main/Gruppe%20hinzufügen_entfernen.action)
 
 Ihr könnt jetzt eure Gruppenmitglieder selbst verwalten, hierzu: 
 
