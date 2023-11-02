@@ -36,25 +36,25 @@ Die `responder`-Library ermöglicht es Atlas Nachrichten als Antwort auf Befehle
 
 ### {if;{user.roles;{$targetId}};includes;{role.id;LernGruppe 1};{=hasGroup;true};{=hasGroup;false}}
 
-1. Die Wenn-Funktion fragt mit Hilfe des des `user`-Library und der darin enthaltenen `roles`-methode über die `Discord API` die Rollen des Nutzers ab, der Parameter `$targetId` sagt der Methode hierbei, dass nicht die Rollen des Anwenders sondern die des Ziel des Befehls abgefragt werden sollen.
+1. Die Wenn-Funktion fragt mit Hilfe des `user`-Library und der darin enthaltenen `roles`-methode über die `Discord API` die Rollen des Nutzers ab, der Parameter `$targetId` sagt der Methode hierbei, dass nicht die Rollen des Anwenders, sondern die des Ziels des Befehls abgefragt werden sollen.
 
-2. Der Rückgabewert des API-Calls ist ein Array in dem die IDs der Rollen als Integer stehen.
+2. Der Rückgabewert des API-Calls ist ein Array, in dem die IDs der Rollen als Integer stehen.
 
 3. Die `includes`-Methode vergleicht jetzt den Inhalt des Arrays mit einem weiteren API-Call, welcher von der `id`-Methode aus dem `roles`-Library ausgelöst wird, hierbei wird als Parameter der Klarname der Rolle mitgegeben.
 
-4. Wenn das Array die ID der gefragten Rolle enthält, wird die variable `hasGroup` auf `true` gesetzt, wenn nicht wird sie auf `false` gesetzt.
+4. Wenn das Array die ID der gefragten Rolle enthält, wird die Variable `hasGroup` auf `true` gesetzt, wenn nicht, wird sie auf `false` gesetzt.
 
 
 ### [#if;{$hasGroup};==;true]
 
-1. Die Wenn-Funktion überprüft ob der Wert der Variable gleich `true` ist
+1. Die Wenn-Funktion überprüft, ob der Wert der Variable gleich `true` ist.
 
-2. Wenn dies der fall ich wird wider das `responder`-Library aufgerufen, diesmal wird die `text`-Methode genutzt damit der Bot eine Nachricht in den Chat sendet, der Inhalt der Nachricht baut sich aus der `nickname`-Methode des ´user`-Labrarys, welche per API-Call mit der ob erklärten `$targetId`-Variable als Parameter, den für den Server gewählten Spitznamen ausgibt und einem String zurück
+2. Wenn dies der Fall ist, wird wieder das `responder`-Library aufgerufen, diesmal wird die `text`-Methode genutzt damit, der Bot eine Nachricht in den Chat sendet, der Inhalt der Nachricht baut sich aus der `nickname`-Methode des ´user`-Labrarys, welche per API-Call mit der ob erklärten `$targetId`-Variable als Parameter, den für den Server gewählten Spitznamen ausgibt und einem String zurück.
 
-3. Als nächstes wird über die `removeRole`-Methode der API mitgeteilt, das dem ausgewählten Nutzer eine Rolle entzogen werden soll, die Methode erwartet eine ID in Form eines Int und einen Nutzer, die ID wird über einen weiteren API-Call von der `name`-Methode mit dem Klarnamen der Rolle als Parameter bereitgestellt und der Nutzer wird wie bekannt über die `$targetId`-Variable mitgegeben.
+3. Als Nächstes wird über die `removeRole`-Methode der API mitgeteilt, dass dem ausgewählten Nutzer eine Rolle entzogen werden soll, die Methode erwartet eine ID in Form eines Int und einen Nutzer, die ID wird über einen weiteren API-Call von der `name`-Methode mit dem Klarnamen der Rolle als Parameter bereitgestellt und der Nutzer wird wie bekannt über die `$targetId`-Variable mitgegeben.
 
 ### [#if;{$hasGroup};==;false]
 
 1. Die Funktion macht im Endeffekt das exakte Gegenteil der vorherigen Funktion, nutz hierbei jedoch bis auf einen Unterschied die gleichen Methoden.
 
-2. Anstatt `removeRole` zu nutzen, wird hier `addRole` genutz um mit den gleich Parametern wie vorher dem Nutzer per API-Call eine Rolle zu zuweisen.
+2. Anstatt `removeRole` zu nutzen, wird hier `addRole` genutzt, um mit den gleichen Parametern wie vorher dem Nutzer per API-Call eine Rolle zu zuweisen.
