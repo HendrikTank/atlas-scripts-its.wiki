@@ -32,7 +32,7 @@ Beinhaltet eine Kontextmenu Actions, welche den Moderatoren von Lerngruppen die 
 
 ### {responder.ephemeral} 
 
-Die `responder`-Library ermöglicht es Atlas Nachrichten als Antwort auf Befehle zu versend, die `ephemeral`-Methode sorgt dafür, dass nur der Sender des Befehls die Antwort sehen kann. 
+Die `responder`-Library ermöglicht es Atlas Nachrichten als Antwort auf Befehle zu versenden, die `ephemeral`-Methode sorgt dafür, dass nur der Sender des Befehls die Antwort sehen kann. 
 
 ### {if;{user.roles;{$targetId}};includes;{role.id;LernGruppe 1};{=hasGroup;true};{=hasGroup;false}}
 
