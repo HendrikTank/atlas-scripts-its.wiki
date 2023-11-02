@@ -1,3 +1,5 @@
+Basiert auf dem Script [Aus Gruppe entfernen.action](atlas-scripts-its/blob/main/Aus%20Gruppe%20entfernen.action)
+
 Ihr könnt jetzt eure Gruppenmitglieder selbst verwalten, hierzu: 
 
 1. Müsst ihr ein rechtsklick auf den gewünschten User machen
