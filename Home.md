@@ -1,16 +1,15 @@
-# atlas-scripts-its
 Sammlung an Scripts für den [Atlas Discord-Bot](https://atlas.bot).
 
 Die Scripts können direkt als .action file importiert werden.
 
 
-## [Gruppenmanagement](wiki/Gruppenmanagement)
+# [Gruppenmanagement](wiki/Gruppenmanagement)
 >[!Important]
 >Nur berechtigte Nutzer können das Tool nutzen
 
 Beinhaltet eine Kontextmenu Actions, welche den Moderatoren von Lerngruppen die Mitgliederverwaltung ohne `MANAGE ROLES` oder `ADMINISTRATOR` Permission ermöglicht
 
-### [Quelltext und Details](https://github.com/HendrikTank/atlas-scripts-its/blob/main/Gruppe%20hinzufügen_entfernen.action)
+## [Quelltext und Details](https://github.com/HendrikTank/atlas-scripts-its/blob/main/Gruppe%20hinzufügen_entfernen.action)
 
 ```
 {responder.ephemeral} 
