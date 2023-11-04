@@ -48,7 +48,7 @@ Die `responder`-Library ermöglicht es Atlas Nachrichten als Antwort auf Befehle
 
 1. Die Wenn-Funktion überprüft, ob der Wert der Variable gleich `true` ist.
 
-2. Wenn dies der Fall ist, wird wieder das `responder`-Library aufgerufen, diesmal wird die `text`-Methode genutzt damit, der Bot eine Nachricht in den Chat sendet, der Inhalt der Nachricht baut sich aus der `nickname`-Methode des ´user`-Labrarys, welche per API-Call mit der ob erklärten `$targetId`-Variable als Parameter, den für den Server gewählten Spitznamen ausgibt und einem String zurück.
+2. Wenn dies der Fall ist, wird wieder das `responder`-Library aufgerufen, diesmal wird die `text`-Methode genutzt damit, der Bot eine Nachricht in den Chat sendet, der Inhalt der Nachricht baut sich aus der `nickname`-Methode des `user`-Labrarys, welche per API-Call mit der ob erklärten `$targetId`-Variable als Parameter, den für den Server gewählten Spitznamen ausgibt und einem String zurück.
 
 3. Als Nächstes wird über die `removeRole`-Methode der API mitgeteilt, dass dem ausgewählten Nutzer eine Rolle entzogen werden soll, die Methode erwartet eine ID in Form eines Int und einen Nutzer, die ID wird über einen weiteren API-Call von der `name`-Methode mit dem Klarnamen der Rolle als Parameter bereitgestellt und der Nutzer wird wie bekannt über die `$targetId`-Variable mitgegeben.
 
