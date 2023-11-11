@@ -1,4 +1,4 @@
-Nutzt mein Action Script für den Atlas Bot: [Aus Gruppe entfernen.action](https://github.com/HendrikTank/atlas-scripts-its/blob/main/Gruppe%20hinzufügen_entfernen.action)
+Nutzt mein Action Script für den Atlas Bot: [Gruppe hinzufügen_entfernen.action](https://github.com/HendrikTank/atlas-scripts-its/blob/main/Gruppe%20hinzufügen_entfernen.action)
 
 Ihr könnt jetzt eure Gruppenmitglieder selbst verwalten, hierzu: 
 
